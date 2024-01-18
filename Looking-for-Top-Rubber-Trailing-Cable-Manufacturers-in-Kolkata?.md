@@ -1,5 +1,5 @@
-Kolkata is home to various industries that are critical for the growth of the city and also the country. Starting from heavy industry to small and medium-scale industries, everyone requires a smooth and flawless supply of products and services that help them boost their productivity. Industries that are in the sectors of power generation, construction, and manufacturing need a sustainable supply of products and services to maintain their production capacity. LD Bhattar and Co. is one of the top rubber trailing cable manufacturers in Kolkata that offers the best-quality LT Furnace, rubber trailing cables, and other industry-specific products to support businesses of all sizes.
-![](https://pin.it/5FK64Na44)
+Kolkata is home to various industries that are critical for the growth of the city and also the country. Starting from heavy industry to small and medium-scale industries, everyone requires a smooth and flawless supply of products and services that help them boost their productivity. Industries that are in the sectors of power generation, construction, and manufacturing need a sustainable supply of products and services to maintain their production capacity. LD Bhattar and Co. is one of the top that offers the best-quality LT Furnace, rubber trailing cables, and other industry-specific products to support businesses of all sizes.
+
 
 ## About LD Bhattar & Co.
 
