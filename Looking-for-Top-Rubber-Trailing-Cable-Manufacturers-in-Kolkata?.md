@@ -3,7 +3,7 @@ Kolkata is home to various industries that are critical for the growth of the ci
 
 ## About LD Bhattar & Co.
 
-We came into existence in 1965 as a manufacturing company delivering top-quality products to several industries in the eastern region. For more than 50 years, LD Bhattar & Co. has been helping businesses increase their production with efficiency. The quality of our items has made us a reputed brand as one of the rubber trailing cable manufacturers in Kolkata, which helps them improve their operations. Also, when it comes to choosing reputed LT Furnace cable manufacturers in Kolkata, LD Bhattar & Co. should be your primary preference.
+We came into existence in 1965 as a manufacturing company delivering top-quality products to several industries in the eastern region. For more than 50 years, LD Bhattar & Co. has been helping businesses increase their production with efficiency. The quality of our items has made us a reputed brand as one of the [rubber trailing cable manufacturers in Kolkata](https://ldbhattar.com/), which helps them improve their operations. Also, when it comes to choosing reputed LT Furnace cable manufacturers in Kolkata, LD Bhattar & Co. should be your primary preference.
 
 ### Pioneer in Manufacturing Electrical Products
 
